@@ -1,5 +1,0 @@
-split,version,seen_customer_id_share,roc_auc,average_precision,log_loss
-row_split,without_id,0.9369,0.8897,0.7297,0.3195
-row_split,with_id,0.9369,0.8893,0.7288,0.3199
-customer_group_split,without_id,0.0,0.8888,0.7254,0.3192
-customer_group_split,with_id,0.0,0.8892,0.7255,0.3189

@@ -1,7 +1,0 @@
-name,training_data,roc_auc,average_precision,log_loss
-logistic,full_train,0.7491,0.3405,0.3685
-logistic,train_subset,0.7549,0.3568,0.3616
-hist_gradient_boosting,full_train,0.8498,0.5388,0.3004
-hist_gradient_boosting,train_subset,0.8498,0.538,0.3006
-random_forest,full_train,0.8395,0.5157,0.3089
-random_forest,train_subset,0.8386,0.5138,0.3095

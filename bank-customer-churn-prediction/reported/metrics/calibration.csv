@@ -1,3 +1,0 @@
-name,version,log_loss,brier_score,roc_auc
-hist_gradient_boosting,raw,0.31947,0.097978,0.889673
-hist_gradient_boosting,sigmoid,0.319411,0.09798,0.889673
