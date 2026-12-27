@@ -1,4 +1,0 @@
-param_model__min_samples_leaf,mean_train_score,mean_test_score,std_test_score,rank_test_score
-20,0.916,0.8851,0.0018,1
-50,0.8982,0.884,0.002,2
-5,0.9621,0.8827,0.002,3
